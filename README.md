@@ -41,6 +41,8 @@ CS2-Bot-Improver enhances Counter-Strike 2 bots for offline matches and private 
 
 Download the package for your operating system from the **[latest release](https://github.com/ed0ard/CS2-Bot-Improver/releases/latest)**.
 
+For an optional, source-built LAN practice variant for two Windows releases, see [FairPractice](extras/fair-practice/README.md). It does not change the standard package.
+
 ### Windows
 
 1. Download and extract **CS2BotImprover.zip**.
