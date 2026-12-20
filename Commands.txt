@@ -11,6 +11,12 @@ bot_aim head
 bot_aim body
 bot_aim mixed
 
+BOT PREAIM (WINDOWS)
+
+css_bot_preaim on
+css_bot_preaim off
+css_bot_preaim status
+
 BOT NADE THROWING
 
 bot_nades less
