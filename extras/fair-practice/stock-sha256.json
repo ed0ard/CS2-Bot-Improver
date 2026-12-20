@@ -1,0 +1,96 @@
+{
+  "v1.4.10": {
+    "files": {
+      "addons/counterstrikesharp/api/CounterStrikeSharp.API.dll": "a4e1982d2e130cfdd81c1a9562c016d65b2ce87c71611a7ee3bbd578d1af038e",
+      "addons/counterstrikesharp/plugins/BotAI/BotAI.dll": "254ffbf27470e0cd4971fe0c57d94732ce467ac6c03c76b43a414527112a5fab",
+      "addons/counterstrikesharp/plugins/BotAimImprover/BotAimImprover.dll": "ceb90a88fe0137ef15da14d461ec63627c24ddad08a4987f7491e2c827603ad2",
+      "addons/counterstrikesharp/plugins/BotBuy/BotBuy.dll": "a778c841ee82cc7692684bcc46e04b31a5c3bf217a67ddf3585efa8eabb361b5",
+      "addons/counterstrikesharp/plugins/BotControllerImpl/BotControllerImpl.dll": "c97f322d1b762d96477913c640b89ea487f0f62db7d835f8f74c82b1b7f384cc",
+      "addons/counterstrikesharp/plugins/BotHiderImpl/BotHiderImpl.dll": "cf537e984abb27f3e15eca050db8372dad76b81c3ab05a408a485d42a661dc2a",
+      "addons/counterstrikesharp/plugins/BotRandomizer/BotRandomizer.dll": "e6c526db9700d682c6819f6640edc5d0dae7c8725a1aa0f906a5bbe95f57c5a7",
+      "addons/counterstrikesharp/plugins/BotState/BotState.dll": "7717e2f42e1c65bbec61e4a0fe891e70aeae9f886f7540d019a31ff03a99a199",
+      "addons/counterstrikesharp/plugins/NadeSystem/NadeSystem.dll": "2a5a68a31221818977582b45701ebb46b077eceab9f7630104f5155c46f69866",
+      "addons/counterstrikesharp/plugins/RoundDamageRecap/RoundDamageRecap.dll": "cd4aa4311e4b9182cd39b90b715e9d5d02fc044f59ab12bbe8b874a424b424d3",
+      "addons/counterstrikesharp/shared/BotControllerApi/BotControllerApi.dll": "3f7525f4ff32cb65cf91777b9cd5a0b34a0cd8566b7c011207c78f6c6c9b5827",
+      "addons/metamod/BotController.vdf": "ff186f07a8a6cb13b7bafd89048e3533c80cb39c18c3a8f34c858e685748d24f",
+      "addons/metamod/BotHider.vdf": "8c4766472418871c530b842e1d1835ecd65a637aea2bfb3b239868a61331fef0",
+      "addons/metamod/BotVision.vdf": "375eaedadd623fbfe1fb7a1d94c14684f1b4f8bad64a455a25c55ef90af96e3a",
+      "addons/metamod/RayTrace.vdf": "75a81e0d279d30e94374dc914fb88876a1dae8a434e564bc0eee68338d685850",
+      "addons/metamod/counterstrikesharp.vdf": "fee4ebccf9194ebfa0f709a8a71a9902fbcea50963a79e38de655de3855fc82a",
+      "addons/metamod/metaplugins.ini": "d32d862096e70fdb4ea60edfa78a50c5b11ca262644287596f18d62dfc903540",
+      "cfg/gamemode_competitive.cfg": "a9c1119649aa01b4dee6c9ef988bbeaf47d3a598689ad09e00fe415812baa41c",
+      "cfg/gamemode_competitive_offline.cfg": "84deb359b25e77cb44793d9025434de06e9d296c6341dd936cfda429dbac40a1",
+      "cfg/my_bot_normal_config.cfg": "99e7bbcc5fec58b275f28701cf889966ba8637ec4d9da510fc839d695c7f3bfd",
+      "gameinfo.gi": "71bc7d4898eb1e8abef524b9b9d8cd0edc9d564888152efe4f23fbf1e8bae75a",
+      "overrides/High/botprofile.vpk": "5e277dfb69a18533465783caabcee669e645ea6d9de923809d95ba72be0a0dc8",
+      "overrides/Low/botprofile.vpk": "dc166b5f84dd74897896af40d8a5bf15f11abc2cc860713ab36ec0e5971f6490",
+      "overrides/Medium/botprofile.vpk": "912f0adc8a9e35bb9f95d9fe16337b22c7ad373c0eedb9afb9cfa3f5eaab4547",
+      "overrides/botprofile.vpk": "912f0adc8a9e35bb9f95d9fe16337b22c7ad373c0eedb9afb9cfa3f5eaab4547"
+    },
+    "plugins": [
+      "addons/counterstrikesharp/plugins/BotAI/BotAI.dll",
+      "addons/counterstrikesharp/plugins/BotAimImprover/BotAimImprover.dll",
+      "addons/counterstrikesharp/plugins/BotBuy/BotBuy.dll",
+      "addons/counterstrikesharp/plugins/BotControllerImpl/BotControllerImpl.dll",
+      "addons/counterstrikesharp/plugins/BotHiderImpl/BotHiderImpl.dll",
+      "addons/counterstrikesharp/plugins/BotRandomizer/BotRandomizer.dll",
+      "addons/counterstrikesharp/plugins/BotState/BotState.dll",
+      "addons/counterstrikesharp/plugins/NadeSystem/NadeSystem.dll",
+      "addons/counterstrikesharp/plugins/RoundDamageRecap/RoundDamageRecap.dll"
+    ],
+    "vdfs": [
+      "addons/metamod/BotController.vdf",
+      "addons/metamod/BotHider.vdf",
+      "addons/metamod/BotVision.vdf",
+      "addons/metamod/RayTrace.vdf",
+      "addons/metamod/counterstrikesharp.vdf"
+    ]
+  },
+  "v1.4.7": {
+    "files": {
+      "addons/counterstrikesharp/api/CounterStrikeSharp.API.dll": "6030fb03bd6655ebece823e98deb0b35d39f6ab7bd958e687627136150bbc3db",
+      "addons/counterstrikesharp/plugins/BotAI/BotAI.dll": "bdd0ad36b55596538ba45eb5671df3344edb5ca9bb4eb3c3c0482f46ad82e7ca",
+      "addons/counterstrikesharp/plugins/BotAimImprover/BotAimImprover.dll": "ceb90a88fe0137ef15da14d461ec63627c24ddad08a4987f7491e2c827603ad2",
+      "addons/counterstrikesharp/plugins/BotBuy/BotBuy.dll": "ce1d1ba6cfa247cb04b8d1629a81739b0b826184c3e02f990670646142772128",
+      "addons/counterstrikesharp/plugins/BotControllerImpl/BotControllerImpl.dll": "679000c8aad08f5541145b562405de45462bc0778a939aa25090b9d30e7b05a2",
+      "addons/counterstrikesharp/plugins/BotHiderImpl/BotHiderImpl.dll": "03a34d3e3a218c1cb4d8d13c440003c06f2603f0b1332288b78e8aa196eebd66",
+      "addons/counterstrikesharp/plugins/BotRandomizer/BotRandomizer.dll": "d0744311705b38f7d961f028fff89246370e981691766972e6a16dd1c4348633",
+      "addons/counterstrikesharp/plugins/BotState/BotState.dll": "7717e2f42e1c65bbec61e4a0fe891e70aeae9f886f7540d019a31ff03a99a199",
+      "addons/counterstrikesharp/plugins/NadeSystem/NadeSystem.dll": "2a5a68a31221818977582b45701ebb46b077eceab9f7630104f5155c46f69866",
+      "addons/counterstrikesharp/plugins/RoundDamageRecap/RoundDamageRecap.dll": "cd4aa4311e4b9182cd39b90b715e9d5d02fc044f59ab12bbe8b874a424b424d3",
+      "addons/counterstrikesharp/shared/BotControllerApi/BotControllerApi.dll": "06da3905c875b5273d87b30d52fa0e6aa16c5a1d162ed6f77694a38c2878ae58",
+      "addons/metamod/BotController.vdf": "ff186f07a8a6cb13b7bafd89048e3533c80cb39c18c3a8f34c858e685748d24f",
+      "addons/metamod/BotHider.vdf": "8c4766472418871c530b842e1d1835ecd65a637aea2bfb3b239868a61331fef0",
+      "addons/metamod/BotVision.vdf": "375eaedadd623fbfe1fb7a1d94c14684f1b4f8bad64a455a25c55ef90af96e3a",
+      "addons/metamod/RayTrace.vdf": "75a81e0d279d30e94374dc914fb88876a1dae8a434e564bc0eee68338d685850",
+      "addons/metamod/counterstrikesharp.vdf": "fee4ebccf9194ebfa0f709a8a71a9902fbcea50963a79e38de655de3855fc82a",
+      "addons/metamod/metaplugins.ini": "d32d862096e70fdb4ea60edfa78a50c5b11ca262644287596f18d62dfc903540",
+      "cfg/gamemode_competitive.cfg": "a9c1119649aa01b4dee6c9ef988bbeaf47d3a598689ad09e00fe415812baa41c",
+      "cfg/gamemode_competitive_offline.cfg": "84deb359b25e77cb44793d9025434de06e9d296c6341dd936cfda429dbac40a1",
+      "cfg/my_bot_normal_config.cfg": "99e7bbcc5fec58b275f28701cf889966ba8637ec4d9da510fc839d695c7f3bfd",
+      "gameinfo.gi": "b61116511b4bf94771ae7f5bed6e020738a2bdeced84310e1c8b046fb85383d5",
+      "overrides/High/botprofile.vpk": "fe47c9292b21d5c58910a14748208d7d6ea3476db8c4c6eb8ab79d6b13966b2c",
+      "overrides/Low/botprofile.vpk": "afa17219a572c5182778f856e2558d61b383bb4a58aa3c22da74682e9d5d85d3",
+      "overrides/Medium/botprofile.vpk": "af84ea2a4b06d3a4ceebe1b7a7b49a924806ccc4d9f06a236fe533277b7302cd",
+      "overrides/botprofile.vpk": "af84ea2a4b06d3a4ceebe1b7a7b49a924806ccc4d9f06a236fe533277b7302cd"
+    },
+    "plugins": [
+      "addons/counterstrikesharp/plugins/BotAI/BotAI.dll",
+      "addons/counterstrikesharp/plugins/BotAimImprover/BotAimImprover.dll",
+      "addons/counterstrikesharp/plugins/BotBuy/BotBuy.dll",
+      "addons/counterstrikesharp/plugins/BotControllerImpl/BotControllerImpl.dll",
+      "addons/counterstrikesharp/plugins/BotHiderImpl/BotHiderImpl.dll",
+      "addons/counterstrikesharp/plugins/BotRandomizer/BotRandomizer.dll",
+      "addons/counterstrikesharp/plugins/BotState/BotState.dll",
+      "addons/counterstrikesharp/plugins/NadeSystem/NadeSystem.dll",
+      "addons/counterstrikesharp/plugins/RoundDamageRecap/RoundDamageRecap.dll"
+    ],
+    "vdfs": [
+      "addons/metamod/BotController.vdf",
+      "addons/metamod/BotHider.vdf",
+      "addons/metamod/BotVision.vdf",
+      "addons/metamod/RayTrace.vdf",
+      "addons/metamod/counterstrikesharp.vdf"
+    ]
+  }
+}
