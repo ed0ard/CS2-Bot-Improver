@@ -91,6 +91,12 @@ On Windows, please download **CS2BotImprover_rules_unchanged.zip** to preserve t
 | `bot_aim body` | Prioritize aiming at the torso. |
 | `bot_aim` | Show the current aim mode. |
 
+### [Preaim](addons/counterstrikesharp/plugins/BotPreaim/README.md) (Windows)
+
+Bots glance at common hiding spots as they approach a corner. CS2 handles the turn. Preaim is on by default on Ancient, Anubis, Cache, Dust II, Inferno, Mirage and Nuke.
+
+Use `css_bot_preaim off` or `css_bot_preaim on` to compare in the same match. Run `css_bot_preaim status` to see which map loaded and how many glances CS2 accepted.
+
 ### Nades
 
 | Command | Description |

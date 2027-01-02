@@ -92,6 +92,12 @@ CS2-Bot-Improver 面向喜欢与人机博弈，或想和朋友一起挑战人机
 | `bot_aim body` | 优先瞄准躯干。 |
 | `bot_aim` | 查看当前瞄准模式。 |
 
+### [预瞄](../addons/counterstrikesharp/plugins/BotPreaim/README.md)（Windows）
+
+人机接近拐角时会提前看一眼常见的藏身位，转头由 CS2 原生视角控制。Ancient、Anubis、Cache、Dust II、Inferno、Mirage 和 Nuke 默认开启预瞄。
+
+在同一局里输入 `css_bot_preaim off` 关闭预瞄，输入 `css_bot_preaim on` 重新开启。用 `css_bot_preaim status` 查看已加载的地图和 CS2 接受的预瞄请求数。
+
 ### 人机道具
 
 | 命令 | 说明 |
